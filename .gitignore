@@ -46,6 +46,9 @@ backups/
 *.backup
 *.bak
 
+# Documentation and development files
+Documents/
+
 # Test files
 test-*.html
 *-test.html
