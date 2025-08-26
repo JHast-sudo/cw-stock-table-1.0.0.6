@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>{{PRODUCT_NAME}} Valentine's Day Gift Certificate</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      width: 595px; /* A5 width */
+      height: 842px; /* A5 height */
+      background-image: url('./valentines.webp');
+      background-size: 595px 842px;
+      background-position: 0 0;
+      background-repeat: no-repeat;
+      position: relative;
+      overflow: hidden;
+      border: 1px solid #ccc;
+    }
+
+    .game-img {
+      position: absolute;
+      /* Perfect positioning - adjusted for Valentine's Day template */
+      top: 200px;
+      left: 50%;
+      transform: translateX(-50%);
+      max-width: 330px;
+      height: auto;
+      border-radius: 12px;
+      border: 4px solid #fff;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+
+    .key-box {
+      position: absolute;
+      /* Perfect positioning - adjusted for Valentine's Day template */
+      top: 690px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #111;
+      color: #fff;
+      font-family: monospace;
+      font-size: 18px;
+      padding: 5px 15px;
+      border-radius: 8px;
+      letter-spacing: 2px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    }
+
+    .instructions {
+      position: absolute;
+      /* Perfect positioning - adjusted for Valentine's Day template */
+      top: 755px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 16px;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.9);
+      padding: 5px 20px;
+      border-radius: 5px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+
+    .instructions a {
+      color: #0077cc;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <img class="game-img" src="{{PRODUCT_IMAGE}}" alt="{{PRODUCT_NAME}}">
+  
+  <div class="key-box">{{ACTIVATION_KEY}}</div>
+  
+  <div class="instructions">
+    Download Instructions: <a href="{{DOWNLOAD_INSTRUCTIONS_URL}}" target="_blank">{{DOWNLOAD_INSTRUCTIONS_TEXT}}</a>
+  </div>
+</body>
+</html>

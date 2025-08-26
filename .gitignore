@@ -1,0 +1,70 @@
+# WordPress Plugin Git Ignore
+# Created for CW Stock Table Plugin
+
+# WordPress specific
+wp-config.php
+wp-config-local.php
+.htaccess
+
+# Development and testing files
+debug.log
+error_log
+*.log
+
+# Temporary development files
+**/temp/
+**/tmp/
+**/.tmp/
+
+# IDE and editor files
+.vscode/settings.json
+.vscode/launch.json
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Node modules (if any)
+node_modules/
+npm-debug.log*
+
+# Composer (if any)
+vendor/
+composer.lock
+
+# Backup files (we have Git for this now!)
+backups/
+*.backup
+*.bak
+
+# Test files
+test-*.html
+*-test.html
+function-test.html
+button-test-simple.html
+shortcode-test.html
+
+# Deployment scripts (we'll replace with Git workflow)
+deploy-*.cmd
+deploy-*.ps1
+*.zip
+
+# Development workflow scripts (replaced by Git)
+dev-workflow*.ps1
+micro-backup.ps1
+simple-snapshot.ps1
+plugin-snapshot*.ps1
+
+# Documentation that changes frequently
+**/QUICK-PROMPTS.md
+**/SESSION-*.md
+**/POST-CHANGE-PROMPT.md

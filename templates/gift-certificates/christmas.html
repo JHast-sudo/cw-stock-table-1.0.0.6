@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>{{PRODUCT_NAME}} Christmas Gift Certificate</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #fefaf6 url('https://i.imgur.com/F9yVb8B.png') repeat;
+      color: #333;
+      width: 595px; /* A5 width */
+      height: 842px; /* A5 height */
+      border: 1px solid #ccc;
+      box-sizing: border-box;
+      position: relative;
+    }
+
+    .card {
+      text-align: center;
+      padding: 30px 40px;
+    }
+
+    h1 {
+      font-size: 36px;
+      color: #b30000;
+      margin-bottom: 20px;
+    }
+
+    .game-img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 12px;
+      border: 4px solid #fff;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .key-box {
+      margin-top: 25px;
+      background: #111;
+      color: #fff;
+      font-family: monospace;
+      font-size: 18px;
+      padding: 15px;
+      border-radius: 8px;
+      letter-spacing: 2px;
+      display: inline-block;
+    }
+
+    .instructions {
+      margin-top: 20px;
+      font-size: 16px;
+    }
+
+    .instructions a {
+      color: #0077cc;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .decor {
+      position: absolute;
+      width: 80px;
+    }
+
+    .decor.tl {
+      top: 10px;
+      left: 10px;
+    }
+
+    .decor.tr {
+      top: 10px;
+      right: 10px;
+    }
+
+    .decor.bl {
+      bottom: 10px;
+      left: 10px;
+    }
+
+    .decor.br {
+      bottom: 10px;
+      right: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Merry Christmas</h1>
+    <img class="game-img" src="{{PRODUCT_IMAGE}}" alt="{{PRODUCT_NAME}}">
+    <div class="key-box">{{ACTIVATION_KEY}}</div>
+    <div class="instructions">
+      Download Instructions: <a href="{{DOWNLOAD_INSTRUCTIONS_URL}}" target="_blank">{{DOWNLOAD_INSTRUCTIONS_TEXT}}</a>
+    </div>
+  </div>
+  <img class="decor tl" src="https://i.imgur.com/NRAfj2A.png" />
+  <img class="decor tr" src="https://i.imgur.com/NRAfj2A.png" />
+  <img class="decor bl" src="https://i.imgur.com/NRAfj2A.png" />
+  <img class="decor br" src="https://i.imgur.com/NRAfj2A.png" />
+</body>
+</html>
