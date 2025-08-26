@@ -137,6 +137,10 @@ class CWST_Free_Gifts {
         add_action( 'wp_ajax_woodmart_ajax_add_to_cart', array( $this, 'woodmart_auto_add_gifts' ), 5 );
         add_action( 'wp_ajax_nopriv_woodmart_ajax_add_to_cart', array( $this, 'woodmart_auto_add_gifts' ), 5 );
         
+        // CRITICAL: Hook to fix WoodMart AJAX subtotal calculation for free gifts
+        add_action( 'wp_ajax_woodmart_ajax_add_to_cart', array( $this, 'fix_woodmart_ajax_subtotal' ), 99 );
+        add_action( 'wp_ajax_nopriv_woodmart_ajax_add_to_cart', array( $this, 'fix_woodmart_ajax_subtotal' ), 99 );
+        
         // ONLY the main WooCommerce cart hook - NO AJAX INTERFERENCE
         add_action( 'woocommerce_add_to_cart', array( $this, 'handle_add_to_cart' ), 10, 6 );
         error_log( 'CWST: Main woocommerce_add_to_cart hook registered - NO INTERFERENCE' );
